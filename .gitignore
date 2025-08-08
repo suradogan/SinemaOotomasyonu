@@ -1,0 +1,35 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+**/bin/
+**/obj/
+**/Release/
+**/Debug/
+
+# Packages
+**/packages/**
+!**/packages/build/
+*.nupkg
+
+# Others
+*.cache
+*.log
+*.pdb
+*.mdb-shm
+*.mdb-wal
+Thumbs.db
+Desktop.ini
+
+# Installers / generated executables
+**/Setup/**
+*.exe
+*.msi
+
+# Keep database file tracked if needed
+!**/snmvt.mdb
+
