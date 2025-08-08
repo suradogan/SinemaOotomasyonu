@@ -12,7 +12,7 @@ Windows Forms tabanlı bilet satış ve seans yönetimi uygulaması. Çift rol (
 - Veritabanı Şeması
 - Konfigürasyon Notları (Önemli)
 - Bilinen Sorunlar ve İyileştirme Önerileri
- - Ekran Görüntüleri
+- Ekran Görüntüleri
 
 ---
 
@@ -155,5 +155,4 @@ Ekran görüntülerini `docs/screenshots/` klasörüne kaydedin; README bu dosya
   </tr>
   
 </table>
-
 
